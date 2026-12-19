@@ -1,2 +1,5 @@
-team_project.txt
+Team Project
+Version 1.0
 Feature A implemented
+Feature B implemented
+
